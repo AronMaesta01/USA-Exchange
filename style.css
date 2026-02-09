@@ -1,0 +1,224 @@
+body{
+margin:0;
+font-family:Arial;
+background:#0b0f17;
+color:white;
+}
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.9)),
+url("imgg/stadium1.png") center/cover;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+.story{
+max-width:1100px;
+margin:auto;
+padding:80px 20px;
+}
+
+.desc{
+opacity:0.8;
+margin-bottom:30px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:14px;
+transition:0.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.carousel{
+position:relative;
+max-width:700px;
+margin:auto;
+}
+
+.slide{
+display:none;
+width:100%;
+border-radius:12px;
+}
+
+.slide.active{
+display:block;
+}
+
+.prev,.next{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+background:white;
+border:none;
+padding:12px;
+cursor:pointer;
+}
+
+.prev{ left:-40px;}
+.next{ right:-40px;}
+
+footer{
+text-align:center;
+padding:30px;
+background:#05070a;
+}
+
+/* SCROLL ANIMATION */
+
+.reveal{
+opacity:0;
+transform:translateY(60px);
+transition:1s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+
+
+/* WATER POLO ULTRA GRID */
+
+.waterpolo-grid{
+
+display:grid;
+grid-template-columns:1fr 1fr 1fr;
+gap:20px;
+align-items:center;
+}
+
+.wp-side{
+display:grid;
+gap:20px;
+}
+
+.wp-side img{
+width:100%;
+border-radius:14px;
+transition:0.4s;
+}
+
+.coach-center{
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.coach-center img{
+width:100%;
+max-width:350px;
+border-radius:16px;
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+transition:0.4s;
+}
+
+.wp-side img:hover,
+.coach-center img:hover{
+transform:scale(1.05);
+}
+
+
+
+/* ===== CINEMATIC FINAL ===== */
+
+.cinematic-final{
+
+height:80vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.95)),
+url("imgg/final.png") center/cover fixed;
+
+padding:40px;
+
+}
+
+.final-overlay{
+
+max-width:700px;
+
+backdrop-filter:blur(10px);
+background:rgba(0,0,0,0.4);
+
+padding:60px 30px;
+
+border-radius:20px;
+
+}
+
+.final-overlay h2{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:20px;
+}
+
+.final-text{
+opacity:0.9;
+line-height:1.6;
+}
+
+.final-quote{
+
+margin-top:40px;
+font-size:1.5rem;
+font-weight:bold;
+letter-spacing:1px;
+
+animation:fadeIn 2s ease forwards;
+
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+
+
+
+/* ===== FIX CENTER TITLES ===== */
+
+.story{
+display:flex;
+flex-direction:column;
+align-items:center;
+text-align:center;
+}
+
+.story h2{
+width:100%;
+margin-bottom:20px;
+}
